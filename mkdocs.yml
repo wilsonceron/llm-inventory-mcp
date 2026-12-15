@@ -1,0 +1,68 @@
+site_name: LLM Inventory MCP
+site_url: https://wilsonceron.github.io/llm-inventory-mcp/
+site_description: "Control inventory by talking to a local LLM: typed MCP tools over MySQL, with preview-confirm writes, role checks and transactional audit."
+site_author: Wilson Ceron
+repo_name: wilsonceron/llm-inventory-mcp
+repo_url: https://github.com/wilsonceron/llm-inventory-mcp
+copyright: Copyright &copy; 2026 Wilson Ceron
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: teal
+      accent: purple
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: lime
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Usage: usage.md
+  - Security model: security-model.md
+  - Code reference: api.md
+
+plugins:
+  - social
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - admonition
+  - pymdownx.arithmatex:
+      generic: true
+  - footnotes
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.mark
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/wilsonceron
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/wilson-ceron/

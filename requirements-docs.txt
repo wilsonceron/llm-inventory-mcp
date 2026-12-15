@@ -1,0 +1,4 @@
+# Documentation site (MkDocs Material, same scheme as the author's
+# other projects). The social plugin needs the imaging extra.
+mkdocs>=1.6
+mkdocs-material[imaging]>=9.5
